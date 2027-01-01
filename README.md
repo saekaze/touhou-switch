@@ -92,7 +92,7 @@ These are defaults: each game's own **Key Config** can rebind them, and **Defaul
 * 60 FPS on every Switch model, native ARM64 code.
 * The 4:3 picture centred with pure black bars (OLED-friendly).
 * Original music straight from your game files.
-* Japanese title in hbmenu on consoles set to 日本語 (not in Touhou 13 yet).
+* Japanese title in hbmenu on consoles set to 日本語.
 * Saves, replays and scores next to the game data.
 
 ---

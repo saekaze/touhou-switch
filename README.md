@@ -1,7 +1,7 @@
 # Touhou Project on Nintendo Switch
 
 ![Platform](https://img.shields.io/badge/Platform-Nintendo%20Switch-e60012?style=for-the-badge&logo=nintendoswitch&logoColor=white)
-![Ports](https://img.shields.io/badge/Ports-13%20games%20%2B%201%20fangame-8a2be2?style=for-the-badge)
+![Ports](https://img.shields.io/badge/Ports-14%20games%20%2B%201%20fangame-8a2be2?style=for-the-badge)
 
 Native homebrew ports of the Touhou Project games for the **Nintendo Switch** (Horizon OS / Atmosphère) — no Linux, Box64 or Wine. Every port runs straight from hbmenu, uses the same controls and can live in one shared folder on the SD card.
 
@@ -21,6 +21,7 @@ Native homebrew ports of the Touhou Project games for the **Nintendo Switch** (H
 | <img width="96" alt="Touhou 10" src="https://github.com/user-attachments/assets/d9c33e0a-3a37-4b76-a2a6-7d73729cd6b7" /> | **Touhou 10: Mountain of Faith**<br>東方風神録 (2007) · needs v1.00a | 1.00a-r7 | [touhou10.nro](https://github.com/saekaze/th10-switch/releases/latest) | [th10-switch](https://github.com/saekaze/th10-switch) |
 | <img width="96" alt="Touhou 11" src="https://raw.githubusercontent.com/saekaze/th11-switch/main/platform/switch/icon.jpg" /> | **Touhou 11: Subterranean Animism**<br>東方地霊殿 (2008) · needs v1.00a | 1.00a-r3 | [touhou11.nro](https://github.com/saekaze/th11-switch/releases/latest) | [th11-switch](https://github.com/saekaze/th11-switch) |
 | <img width="96" alt="Touhou 12" src="https://raw.githubusercontent.com/saekaze/th12-switch/main/platform/switch/icon.jpg" /> | **Touhou 12: Undefined Fantastic Object**<br>東方星蓮船 (2009) · needs v1.00b | 1.00b-r2 | [touhou12.nro](https://github.com/saekaze/th12-switch/releases/latest) | [th12-switch](https://github.com/saekaze/th12-switch) |
+| <img width="96" alt="Touhou 13" src="https://raw.githubusercontent.com/saekaze/th13-switch/main/platform/switch/icon.jpg" /> | **Touhou 13: Ten Desires**<br>東方神霊廟 (2011) · needs v1.00c | 1.00c-r1 | [touhou13.nro](https://github.com/saekaze/th13-switch/releases/latest) | [th13-switch](https://github.com/saekaze/th13-switch) |
 | <img width="96" alt="Touhou 14" src="https://raw.githubusercontent.com/saekaze/th14-switch/main/platform/switch/icon.jpg" /> | **Touhou 14: Double Dealing Character**<br>東方輝針城 (2013) · needs v1.00b<br>⏳ *Every launch takes about 12 s: it builds its shaders behind the loading screen.* | 1.00b-r1 | [touhou14.nro](https://github.com/saekaze/th14-switch/releases/latest) | [th14-switch](https://github.com/saekaze/th14-switch) |
 | <img width="96" alt="Touhou 15" src="https://raw.githubusercontent.com/saekaze/th15-switch/main/platform/switch/icon.jpg" /> | **Touhou 15: Legacy of Lunatic Kingdom**<br>東方紺珠伝 (2015) · needs v1.00b<br>⏳ *The first launch is long (it builds the text font once) — after that it's fine.* | 1.00b-r3 | [touhou15.nro](https://github.com/saekaze/th15-switch/releases/latest) | [th15-switch](https://github.com/saekaze/th15-switch) |
 | <img width="96" alt="Touhou 16" src="https://raw.githubusercontent.com/saekaze/th16-switch/main/platform/switch/icon.jpg" /> | **Touhou 16: Hidden Star in Four Seasons**<br>東方天空璋 (2017) · needs v1.00a<br> | 1.00a-r1 | [touhou16.nro](https://github.com/saekaze/th16-switch/releases/latest) | [th16-switch](https://github.com/saekaze/th16-switch) |
@@ -49,6 +50,7 @@ sd:/switch/touhou/
     ├── touhou10/    touhou10.nro + th10.dat, thbgm.dat
     ├── touhou11/    touhou11.nro + th11.dat, thbgm.dat
     ├── touhou12/    touhou12.nro + th12.exe, th12.dat, thbgm.dat
+    ├── touhou13/    touhou13.nro + th13.dat, thbgm.dat
     ├── touhou14/    touhou14.nro + th14.dat, thbgm.dat
     ├── touhou15/    touhou15.nro + th15.dat, thbgm.dat
     ├── touhou16/    touhou16.nro + th16.dat, thbgm.dat
@@ -63,6 +65,8 @@ Add `msgothic.ttc` (from `C:\Windows\Fonts`) to each folder for the original Jap
 > ⏳ **Touhou 15's first launch takes much longer than usual.** Its text needs Windows fonts that aren't in the game files, so the port builds the font from `msgothic.ttc` (about 7,500 characters in 8 sizes) and saves it as `fontcache/` (~55 MB). Let the loading screen (少女祈祷中) run — every launch after that loads the saved font and is quick.
 
 Each port always checks its own folder first, and older layouts (`sd:/switch/th08/`, `sd:/touhou10/` …) keep working. See each repository's README for the exact files.
+
+**Touhou 13** only looks in `sd:/switch/touhou/touhou13/`.
 
 *Wonderful Waking World uses its own layout (`sd:/switch/thwww/`) — see its README.*
 
@@ -79,6 +83,8 @@ Each port always checks its own folder first, and older layouts (`sd:/switch/th0
 
 These are defaults: each game's own **Key Config** can rebind them, and **Default** there brings this layout back. The D-Pad and sticks only move.
 
+**Touhou 13** differs for now: **R / ZR** is Trance, its Key Config does not change the buttons, and there is no hold-to-skip for dialogue.
+
 **Touhou 7.5** is a fighting game: **B** / **A** / **Y** / **X** are its A / B / C / D buttons (weak, strong, spell card, dash; L/ZL and R/ZR also give C and D), **+** pauses. The Joy-Cons are player 1, a Pro Controller player 2.
 
 ## 🖥 Common features
@@ -86,7 +92,7 @@ These are defaults: each game's own **Key Config** can rebind them, and **Defaul
 * 60 FPS on every Switch model, native ARM64 code.
 * The 4:3 picture centred with pure black bars (OLED-friendly).
 * Original music straight from your game files.
-* Japanese title in hbmenu on consoles set to 日本語.
+* Japanese title in hbmenu on consoles set to 日本語 (not in Touhou 13 yet).
 * Saves, replays and scores next to the game data.
 
 ---
@@ -95,6 +101,6 @@ These are defaults: each game's own **Key Config** can rebind them, and **Defaul
 
 * **ZUN / Team Shanghai Alice** — the Touhou Project games; **Twilight Frontier** — co-developer of Immaterial and Missing Power.
 * **Oligarchomp** — Wonderful Waking World.
-* The reconstructions these ports are built on: [GensokyoClub/th06](https://github.com/GensokyoClub/th06), [some100/th07](https://github.com/some100/th07), [Ritosa2333](https://github.com/Ritosa2333) (th08, th09, th10, th11, and th14, th17 and th20 through [eagler-touhou](https://github.com/Ritosa2333/eagler-touhou) — MIT, [confirmed by the author](https://github.com/Ritosa2333/th10/issues/3)), [SteinsGateON](https://space.bilibili.com/34714121) (th15, MIT, published by [Ritosa2333](https://github.com/Ritosa2333/th15); th075, MIT, published by [Goan114](https://github.com/Goan114/th075)), [Tweet-META](https://github.com/Tweet-META/th12) (th12, MIT, also published by [Ritosa2333](https://github.com/Ritosa2333/th12)) [johnthreekay/th16](https://github.com/johnthreekay/th16) (th16) and the [Butterscotch](https://github.com/ButterscotchRunner/Butterscotch) GameMaker runner.
+* The reconstructions these ports are built on: [GensokyoClub/th06](https://github.com/GensokyoClub/th06), [some100/th07](https://github.com/some100/th07), [Ritosa2333](https://github.com/Ritosa2333) (th08, th09, th10, th11, and th14, th17 and th20 through [eagler-touhou](https://github.com/Ritosa2333/eagler-touhou) — MIT, [confirmed by the author](https://github.com/Ritosa2333/th10/issues/3)), [SteinsGateON](https://space.bilibili.com/34714121) (th15, MIT, published by [Ritosa2333](https://github.com/Ritosa2333/th15); th075, MIT, published by [Goan114](https://github.com/Goan114/th075)), [Tweet-META](https://github.com/Tweet-META/th12) (th12, MIT, also published by [Ritosa2333](https://github.com/Ritosa2333/th12)) [johnthreekay/th16](https://github.com/johnthreekay/th16) (th16), [AgentMystia/th13](https://github.com/AgentMystia/th13) (th13) and the [Butterscotch](https://github.com/ButterscotchRunner/Butterscotch) GameMaker runner.
 * **[シエル](https://github.com/kan8223-dotcom/th10-psp-native)** (native PSP ports of Touhou) — worked out how the PC game builds its 少女祈祷中 loading screen and shared the code from their TH15 PSP port; Touhou 15 uses it since 1.00b-r3.
 * **Switchbrew & devkitPro** — libnx and the Switch toolchain.
